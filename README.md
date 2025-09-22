@@ -2,6 +2,8 @@
 
 A powerful, feature-rich infinite canvas application built with React, TypeScript, and modern web technologies. Create, draw, and organize your ideas on an unlimited digital canvas with professional-grade tools and intuitive controls.
 
+🔗 **Live Repository**: [https://github.com/TagorianPadmesh/infinite-canvas](https://github.com/TagorianPadmesh/infinite-canvas)
+
 ## ✨ Features
 
 ### 🖌️ Drawing Tools
@@ -54,7 +56,7 @@ A powerful, feature-rich infinite canvas application built with React, TypeScrip
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/infinite-canvas.git
+   git clone https://github.com/TagorianPadmesh/infinite-canvas.git
    cd infinite-canvas
    ```
 
@@ -156,7 +158,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-If you have any questions or need help, please open an issue on GitHub or contact the maintainers.
+If you have any questions or need help, please open an issue on the [GitHub repository](https://github.com/TagorianPadmesh/infinite-canvas/issues) or contact the maintainers.
+
+## 🌟 Star the Project
+
+If you find this project useful, please consider giving it a star on GitHub! ⭐
 
 ---
 
